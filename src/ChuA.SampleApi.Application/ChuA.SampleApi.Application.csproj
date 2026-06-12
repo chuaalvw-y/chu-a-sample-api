@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\ChuA.SampleApi.Domain\ChuA.SampleApi.Domain.csproj" />
+  </ItemGroup>
+</Project>

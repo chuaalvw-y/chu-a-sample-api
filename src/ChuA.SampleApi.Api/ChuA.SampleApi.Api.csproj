@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <ItemGroup>
+    <ProjectReference Include="..\ChuA.SampleApi.Application\ChuA.SampleApi.Application.csproj" />
+    <ProjectReference Include="..\ChuA.SampleApi.Infrastructure\ChuA.SampleApi.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

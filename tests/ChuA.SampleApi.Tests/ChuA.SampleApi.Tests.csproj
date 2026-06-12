@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\ChuA.SampleApi.Application\ChuA.SampleApi.Application.csproj" />
+    <ProjectReference Include="..\..\src\ChuA.SampleApi.Infrastructure\ChuA.SampleApi.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <ProjectReference Include="..\ChuA.SampleApi.Application\ChuA.SampleApi.Application.csproj" />
+  </ItemGroup>
+</Project>
